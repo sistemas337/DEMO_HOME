@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>VM Solutions | Inmobiliaria</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+<aside id="sidebar"><div class="brand"><b>VM</b><div><strong>VM Solutions</strong><span>Inmobiliaria</span></div></div>
+<nav>
+<button class="active" data-view="dashboard">⌂ Dashboard</button><button data-view="propiedades">🏡 Propiedades</button><button data-view="clientes">👥 Clientes</button><button data-view="agenda">📅 Agenda</button><button data-view="contratos">📄 Contratos</button><button data-view="juridico">⚖️ Asesorías jurídicas</button><button data-view="reportes">📊 Reportes</button>
+</nav><div class="demo"><i></i><div><strong>Demo activa</strong><small>Datos de ejemplo</small></div></div><div class="user"><span>VM</span><div><strong>Viridiana Muñoz</strong><small>Administradora</small></div></div></aside>
+<main>
+<header><button id="menu">☰</button><div><small>PANEL DE GESTIÓN</small><h1 id="title">Dashboard</h1></div><button class="primary add-property">+ Nueva propiedad</button></header>
+<section id="dashboard" class="view active">
+<div class="hero"><div><em>Resumen de julio</em><h2>Todo tu despacho inmobiliario en un solo lugar.</h2><p>Controla propiedades, prospectos, rentas, contratos y asesorías jurídicas.</p></div><div class="hero-total"><strong>$1,245,000</strong><span>Operaciones activas</span></div></div>
+<div class="stats"><article><span>🏡</span><div><small>Propiedades disponibles</small><b>24</b><em>+3 este mes</em></div></article><article><span>👥</span><div><small>Prospectos activos</small><b>38</b><em>12 con seguimiento</em></div></article><article><span>📅</span><div><small>Citas esta semana</small><b>11</b><em>4 para hoy</em></div></article><article><span>⚖️</span><div><small>Asuntos jurídicos</small><b>9</b><em>3 próximos a vencer</em></div></article></div>
+<div class="grid2"><article class="panel"><div class="panel-head"><div><small>ACTIVIDAD COMERCIAL</small><h3>Operaciones por mes</h3></div></div><div class="chart"><i style="height:36%"></i><i style="height:52%"></i><i style="height:44%"></i><i style="height:68%"></i><i style="height:77%"></i><i class="accent" style="height:92%"></i></div><div class="months"><span>Ene</span><span>Feb</span><span>Mar</span><span>Abr</span><span>May</span><span>Jun</span></div></article>
+<article class="panel"><div class="panel-head"><div><small>PRÓXIMAS ACTIVIDADES</small><h3>Agenda</h3></div></div><div class="timeline"><div><time>10:00</time><p><b>Visita Casa Bosques</b><span>Laura Hernández</span></p></div><div><time>12:30</time><p><b>Firma de contrato</b><span>Departamento Roma</span></p></div><div><time>16:00</time><p><b>Asesoría jurídica</b><span>Revisión de arrendamiento</span></p></div></div></article></div>
+<article class="panel"><div class="panel-head"><div><small>INVENTARIO DESTACADO</small><h3>Propiedades recientes</h3></div><button class="link" data-go="propiedades">Ver todas</button></div><div class="properties" id="featured"></div></article>
+</section>
+<section id="propiedades" class="view"><div class="toolbar"><input id="search" placeholder="Buscar por zona, tipo o precio..."><select id="filter"><option value="all">Todos los estatus</option><option>Disponible</option><option>Rentada</option><option>Vendida</option><option>Apartada</option></select><button class="primary add-property">+ Agregar propiedad</button></div><div class="properties" id="propertyList"></div></section>
+<section id="clientes" class="view"><div class="heading"><div><small>CRM INMOBILIARIO</small><h2>Clientes y prospectos</h2></div><button class="primary modal-open" data-title="Registrar cliente">+ Nuevo cliente</button></div><div class="table"><table><thead><tr><th>Cliente</th><th>Interés</th><th>Presupuesto</th><th>Último contacto</th><th>Estatus</th></tr></thead><tbody id="clientRows"></tbody></table></div></section>
+<section id="agenda" class="view"><div class="heading"><div><small>ORGANIZACIÓN DIARIA</small><h2>Agenda de visitas y firmas</h2></div><button class="primary modal-open" data-title="Agendar cita">+ Nueva cita</button></div><div class="cards" id="agendaCards"></div></section>
+<section id="contratos" class="view"><div class="heading"><div><small>DOCUMENTACIÓN</small><h2>Contratos y operaciones</h2></div><button class="primary modal-open" data-title="Crear contrato">+ Nuevo contrato</button></div><div class="table"><table><thead><tr><th>Folio</th><th>Tipo</th><th>Cliente</th><th>Propiedad</th><th>Fecha</th><th>Estatus</th></tr></thead><tbody id="contractRows"></tbody></table></div></section>
+<section id="juridico" class="view"><div class="heading"><div><small>SERVICIOS LEGALES</small><h2>Asesorías jurídicas</h2></div><button class="primary modal-open" data-title="Registrar asesoría">+ Nueva asesoría</button></div><div class="cards" id="legalCards"></div></section>
+<section id="reportes" class="view"><div class="heading"><div><small>ANÁLISIS</small><h2>Reportes del despacho</h2></div><button class="primary report">Descargar reporte</button></div><div class="cards reports"><article>📈<h3>Ventas y rentas</h3><p>Operaciones cerradas, montos y comisiones.</p><button class="report">Generar PDF</button></article><article>🏘️<h3>Inventario</h3><p>Disponibles, apartadas, vendidas y rentadas.</p><button class="report">Exportar Excel</button></article><article>👥<h3>Prospectos</h3><p>Seguimiento, fuentes de contacto y conversión.</p><button class="report">Generar PDF</button></article><article>⚖️<h3>Asesorías</h3><p>Expedientes, honorarios y responsables.</p><button class="report">Exportar Excel</button></article></div></section>
+</main></div>
+<div id="modal" class="modal"><div class="modal-card"><button id="close">×</button><small>NUEVO REGISTRO</small><h2 id="modalTitle">Agregar propiedad</h2><form id="form"><div class="form-grid"><label>Nombre<input required placeholder="Ej. Casa Jardines"></label><label>Tipo<select><option>Casa</option><option>Departamento</option><option>Terreno</option><option>Local</option></select></label><label>Ubicación<input required placeholder="Colonia o municipio"></label><label>Precio<input required type="number" placeholder="2500000"></label></div><label>Notas<textarea placeholder="Descripción breve..."></textarea></label><button class="primary full">Guardar en demo</button></form></div></div>
+<div id="toast">Registro guardado correctamente</div>
+<script src="app.js"></script>
+</body></html>
